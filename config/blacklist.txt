@@ -1,0 +1,7 @@
+mimikatz.exe
+psexec.exe
+nc.exe
+netcat.exe
+malware.exe
+payload.exe
+hacktool.exe

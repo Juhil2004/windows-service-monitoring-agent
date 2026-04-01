@@ -1,0 +1,10 @@
+[
+    ["winword.exe", "powershell.exe"],
+    ["winword.exe", "cmd.exe"],
+    ["excel.exe", "powershell.exe"],
+    ["excel.exe", "cmd.exe"],
+    ["outlook.exe", "powershell.exe"],
+    ["outlook.exe", "cmd.exe"],
+    ["explorer.exe", "wscript.exe"],
+    ["powershell.exe", "rundll32.exe"]
+]

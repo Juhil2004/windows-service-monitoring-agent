@@ -1,0 +1,11 @@
+# Ignore logs and reports
+logs/
+reports/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db
